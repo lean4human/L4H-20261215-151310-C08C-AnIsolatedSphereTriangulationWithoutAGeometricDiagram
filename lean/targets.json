@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "4738495435c38efd60e729f75e9c5064989d37a79714ae5228ac6f9cf6a95fde",
-      "source": {
-        "revision": "532588eb503300d7ae20b0337ee3c38cf6ca0618",
-        "path": "README.md",
-        "sha256": "ca059c4798cf614a40338bb4ed262a7fbd12734640b29150c734a1d6a8e133ff",
-        "authors": [
-          "Randall Dougherty",
-          "Vance Faber",
-          "Michael Murphy"
-        ],
-        "locator": "Problem 28, Partial and Related Results, topological tetrahedralizations and geometric realizability",
-        "prior_credit": "The Open Problems Project cites Randall Dougherty, Vance Faber and Michael Murphy for both the obstruction and its geometric limitation."
-      },
       "reading": {
         "en": {
           "statement": "Among triangulations of the three sphere on sixteen vertices, there are two nonisomorphic triangulations, one of which admits neither a vertex preserving bistellar move nor a geometric three dimensional diagram. Thus their flip graph is disconnected.",
@@ -37,7 +23,45 @@
           "title": "没有几何图解的孤立三维球面剖分",
           "value": "孤立球面剖分说明拓扑情形下连通性可以失效。几何图解的条件说明此例的适用范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Removing the outer tetrahedron retains its proper faces. The lack of a diagram is distinct from the impossibility of embedding a closed sphere in three space. Moves adding vertices are excluded.",
+        "correspondence": {
+          "conclusion": "The isolated vertex has a different isomorphism class to which it cannot travel. The same isolated triangulation has no geometric diagram.",
+          "correspondence": "This is the move criterion in dimension three. Since the link is all proper subsets of A, the local subcomplex can be exchanged with the opposite one. With no such pair there is no first step. The diagram condition checks independence, coverage inside an outer facet and face intersections after removing that facet.",
+          "definitions": "Nonnegative coordinates summing to one with support in the complex give the ordinary realization. Each face lies in a tetrahedron. Vertex permutations test isomorphism.",
+          "hypotheses": "A move needs a missing edge or triangle A. The link of the complementary present simplex B must be exactly the boundary of A. Both cardinality patterns are allowed.",
+          "reviewer": "site-review-EuJpECJ1ibPs0vV9cXYf4DvU02i-qm_cni2Qg9WeOVo",
+          "scope": "The target uses the witness size and move criterion of the cited result. It says nothing about disconnectedness for geometric point sets in three space.",
+          "source_statement": "Among triangulations of the three sphere on sixteen vertices, there are two nonisomorphic triangulations, one of which admits neither a vertex preserving bistellar move nor a geometric three dimensional diagram. Thus their flip graph is disconnected."
+        },
+        "dependencies": "Dougherty, Faber and Murphy, Section 2 and Theorems 1 and 2. Mathlib supplies homeomorphisms, metric spheres, affine independence and convex hulls.",
+        "domains": "Complexes on sixteen vertices and barycentric realizations in real coordinate space. The comparison sphere is the unit sphere in four real dimensions.",
+        "evidence": {
+          "audit_sha256": "fa9e0c28b5994e03b30997bf26f528b1fd3f8fa8bb31f9bad082fb93013fcc28",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a8ad78d32bc273fc0928c8e16fe8abd018058f7fa0fbceda27ae5587c135fb49"
+        },
+        "nonvacuity": "Starting with the boundary of a four simplex, eleven successive stellar subdivisions of tetrahedra give sixteen vertices and a noncomplete graph, distinct from the complete graph in the cited construction.",
+        "preparer": "site-publication-532588eb503300d7ae20b0337ee3c38cf6ca0618",
+        "reviewer": "site-review-EuJpECJ1ibPs0vV9cXYf4DvU02i-qm_cni2Qg9WeOVo",
+        "source_sha256": "ca059c4798cf614a40338bb4ed262a7fbd12734640b29150c734a1d6a8e133ff",
+        "target_digest": "4738495435c38efd60e729f75e9c5064989d37a79714ae5228ac6f9cf6a95fde"
+      },
+      "source": {
+        "authors": [
+          "Randall Dougherty",
+          "Vance Faber",
+          "Michael Murphy"
+        ],
+        "locator": "Problem 28, Partial and Related Results, topological tetrahedralizations and geometric realizability",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project cites Randall Dougherty, Vance Faber and Michael Murphy for both the obstruction and its geometric limitation.",
+        "revision": "532588eb503300d7ae20b0337ee3c38cf6ca0618",
+        "sha256": "ca059c4798cf614a40338bb4ed262a7fbd12734640b29150c734a1d6a8e133ff"
+      },
+      "state": "ready",
+      "target_digest": "4738495435c38efd60e729f75e9c5064989d37a79714ae5228ac6f9cf6a95fde"
     }
   }
 }
