@@ -1,0 +1,89 @@
+{
+  "clauses": [
+    {
+      "excerpt": "topological tetrahedralizations in 3D",
+      "id": "sphere",
+      "lean_fragment": "sphereMesh T ∧ sphereMesh U",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Settled in the negative",
+      "id": "negative",
+      "lean_fragment": "(¬ ∃ f : Equiv.Perm SphereVertex, ∀ S, S ∈ T ↔ f '' S ∈ U) ∧\n    ¬ sphereMove T",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "cannot be realized geometrically",
+      "id": "diagram",
+      "lean_fragment": "¬ sphereDiagram T",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-532588eb503300d7ae20b0337ee3c38cf6ca0618",
+  "reading": {
+    "en": {
+      "contribution": "An isolated sphere triangulation shows failure of connectivity for topological moves, while the diagram condition explains the limitation of this example.",
+      "credit": "The Open Problems Project cites Randall Dougherty, Vance Faber and Michael Murphy for both the obstruction and its geometric limitation.",
+      "motivation": "A topological example can settle the point set question only if the requisite geometry is available.",
+      "statement": "Among triangulations of the three sphere on sixteen vertices, there are two nonisomorphic triangulations, one of which admits neither a vertex preserving bistellar move nor a geometric three dimensional diagram. Thus their flip graph is disconnected.",
+      "title": "An isolated triangulation of the three sphere without a geometric diagram"
+    },
+    "zh": {
+      "contribution": "孤立球面剖分说明拓扑情形下连通性可以失效。几何图解的条件说明此例的适用范围。",
+      "credit": "开放问题项目引用 Randall Dougherty、Vance Faber 和 Michael Murphy 对孤立剖分及其几何限制的研究。",
+      "motivation": "将拓扑反例用于点集问题，需要先弄清能否实现所需的几何结构。",
+      "statement": "在十六个顶点上的三维球面剖分中，存在两种不同构的剖分，其中一种既不允许保持顶点的双星翻转，也没有三维几何图解。因此该翻转图不连通。",
+      "title": "没有几何图解的孤立三维球面剖分"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-151310-C08C-AnIsolatedSphereTriangulationWithoutAGeometricDiagram",
+  "review_scope": {
+    "boundary_cases": "Removing the outer tetrahedron retains its proper faces. The lack of a diagram is distinct from the impossibility of embedding a closed sphere in three space. Moves adding vertices are excluded.",
+    "correspondence": {
+      "conclusion": "The isolated vertex has a different isomorphism class to which it cannot travel. The same isolated triangulation has no geometric diagram.",
+      "correspondence": "This is the move criterion in dimension three. Since the link is all proper subsets of A, the local subcomplex can be exchanged with the opposite one. With no such pair there is no first step. The diagram condition checks independence, coverage inside an outer facet and face intersections after removing that facet.",
+      "definitions": "Nonnegative coordinates summing to one with support in the complex give the ordinary realization. Each face lies in a tetrahedron. Vertex permutations test isomorphism.",
+      "hypotheses": "A move needs a missing edge or triangle A. The link of the complementary present simplex B must be exactly the boundary of A. Both cardinality patterns are allowed.",
+      "reviewer": "site-review-EuJpECJ1ibPs0vV9cXYf4DvU02i-qm_cni2Qg9WeOVo",
+      "scope": "The target uses the witness size and move criterion of the cited result. It says nothing about disconnectedness for geometric point sets in three space.",
+      "source_statement": "Among triangulations of the three sphere on sixteen vertices, there are two nonisomorphic triangulations, one of which admits neither a vertex preserving bistellar move nor a geometric three dimensional diagram. Thus their flip graph is disconnected."
+    },
+    "dependencies": "Dougherty, Faber and Murphy, Section 2 and Theorems 1 and 2. Mathlib supplies homeomorphisms, metric spheres, affine independence and convex hulls.",
+    "domains": "Complexes on sixteen vertices and barycentric realizations in real coordinate space. The comparison sphere is the unit sphere in four real dimensions.",
+    "nonvacuity": "Starting with the boundary of a four simplex, eleven successive stellar subdivisions of tetrahedra give sixteen vertices and a noncomplete graph, distinct from the complete graph in the cited construction.",
+    "preparer": "site-publication-532588eb503300d7ae20b0337ee3c38cf6ca0618",
+    "reviewer": "site-review-EuJpECJ1ibPs0vV9cXYf4DvU02i-qm_cni2Qg9WeOVo",
+    "source_sha256": "ca059c4798cf614a40338bb4ed262a7fbd12734640b29150c734a1d6a8e133ff",
+    "target_digest": "4738495435c38efd60e729f75e9c5064989d37a79714ae5228ac6f9cf6a95fde"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Randall Dougherty",
+      "Vance Faber",
+      "Michael Murphy"
+    ],
+    "locator": "Problem 28, Partial and Related Results, topological tetrahedralizations and geometric realizability",
+    "path": "README.md",
+    "prior_credit": "The Open Problems Project cites Randall Dougherty, Vance Faber and Michael Murphy for both the obstruction and its geometric limitation.",
+    "revision": "532588eb503300d7ae20b0337ee3c38cf6ca0618",
+    "sha256": "ca059c4798cf614a40338bb4ed262a7fbd12734640b29150c734a1d6a8e133ff"
+  },
+  "source_digest": "ca059c4798cf614a40338bb4ed262a7fbd12734640b29150c734a1d6a8e133ff",
+  "sources": {
+    "README.md": {
+      "sha256": "ca059c4798cf614a40338bb4ed262a7fbd12734640b29150c734a1d6a8e133ff"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nabbrev SphereVertex := Fin 16\nabbrev SphereFaces := Set (Set SphereVertex)\n\ndef sphereSpace (T : SphereFaces) : Set (SphereVertex → ℝ) :=\n  {x | (∀ i, 0 ≤ x i) ∧ (∑ i, x i) = 1 ∧ {i | x i ≠ 0} ∈ T}\n\ndef sphereMesh (T : SphereFaces) : Prop :=\n  (∀ i : SphereVertex, {i} ∈ T) ∧\n  (∀ S ∈ T, ∀ R ⊆ S, R ∈ T) ∧\n  (∀ S ∈ T, ∃ R ∈ T, S ⊆ R ∧ R.ncard = 4) ∧\n  Nonempty (↥(sphereSpace T) ≃ₜ ↥(Metric.sphere (0 : EuclideanSpace ℝ (Fin 4)) 1))\n\ndef sphereMove (T : SphereFaces) : Prop :=\n  ∃ A B : Set SphereVertex, Disjoint A B ∧\n    ((A.ncard = 2 ∧ B.ncard = 3) ∨ (A.ncard = 3 ∧ B.ncard = 2)) ∧\n    A ∉ T ∧ B ∈ T ∧\n    ∀ R : Set SphereVertex, (Disjoint R B ∧ R ∪ B ∈ T) ↔ R ⊂ A\n\ndef sphereDiagram (T : SphereFaces) : Prop :=\n  ∃ F ∈ T, F.ncard = 4 ∧ ∃ p : SphereVertex → (Fin 3 → ℝ),\n    Function.Injective p ∧\n    (∀ S ∈ T, AffineIndependent ℝ (fun i : S => p i)) ∧\n    (∀ i, p i ∈ convexHull ℝ (p '' F)) ∧\n    (∀ x ∈ convexHull ℝ (p '' F),\n      ∃ S ∈ T, S ≠ F ∧ x ∈ convexHull ℝ (p '' S)) ∧\n    (∀ S ∈ T, S ≠ F → ∀ R ∈ T, R ≠ F →\n      convexHull ℝ (p '' S) ∩ convexHull ℝ (p '' R) = convexHull ℝ (p '' (S ∩ R)))\n\ndef wishpool_target_prop : Prop :=\n  ∃ T U : SphereFaces, sphereMesh T ∧ sphereMesh U ∧\n    (¬ ∃ f : Equiv.Perm SphereVertex, ∀ S, S ∈ T ↔ f '' S ∈ U) ∧\n    ¬ sphereMove T ∧ ¬ sphereDiagram T\n",
+    "state": "preparing",
+    "target_digest": "4738495435c38efd60e729f75e9c5064989d37a79714ae5228ac6f9cf6a95fde"
+  },
+  "target_id": "proposition"
+}

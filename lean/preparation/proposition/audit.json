@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A vertex insertion is outside the fixed-vertex graph. The outer facet is allowed to be any tetrahedron in the chosen complex.",
+      "clause": "sphere",
+      "conclusion": "One triangulation has neither a vertex-preserving move nor a Euclidean diagram. A second nonisomorphic triangulation witnesses a distinct vertex of the graph.",
+      "definitions": "A pure simplicial complex whose realization is homeomorphic to the three-sphere models the cited tetrahedralization. Links identify the local bistellar moves.",
+      "dependencies": "The realization uses barycentric coordinates. A diagram tests injectivity, affine independence, convex hull coverage and face-to-face intersection inside the outer simplex.",
+      "hypotheses": "All labels occur as vertices and all faces extend to tetrahedra. The forbidden moves preserve vertex count and use two and three vertices across the exchanged configurations.",
+      "nonvacuity": "Repeatedly subdividing the inside of one tetrahedron in a diagram of a simplex boundary produces geometrically realizable examples on sixteen vertices.",
+      "quantifiers": "The witness selects two tetrahedral complexes on sixteen labels. Moves range over disjoint face and replacement configurations, and diagrams range over all outer tetrahedra and injective placements.",
+      "scope_and_credit": "The source explicitly identifies the example as topological and nonrealizable by straight tetrahedra. This conclusion is attributed to Dougherty, Faber and Murphy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A vertex insertion is outside the fixed-vertex graph. The outer facet is allowed to be any tetrahedron in the chosen complex.",
+      "clause": "negative",
+      "conclusion": "One triangulation has neither a vertex-preserving move nor a Euclidean diagram. A second nonisomorphic triangulation witnesses a distinct vertex of the graph.",
+      "definitions": "A pure simplicial complex whose realization is homeomorphic to the three-sphere models the cited tetrahedralization. Links identify the local bistellar moves.",
+      "dependencies": "The realization uses barycentric coordinates. A diagram tests injectivity, affine independence, convex hull coverage and face-to-face intersection inside the outer simplex.",
+      "hypotheses": "All labels occur as vertices and all faces extend to tetrahedra. The forbidden moves preserve vertex count and use two and three vertices across the exchanged configurations.",
+      "nonvacuity": "Repeatedly subdividing the inside of one tetrahedron in a diagram of a simplex boundary produces geometrically realizable examples on sixteen vertices.",
+      "quantifiers": "The witness selects two tetrahedral complexes on sixteen labels. Moves range over disjoint face and replacement configurations, and diagrams range over all outer tetrahedra and injective placements.",
+      "scope_and_credit": "The source explicitly identifies the example as topological and nonrealizable by straight tetrahedra. This conclusion is attributed to Dougherty, Faber and Murphy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A vertex insertion is outside the fixed-vertex graph. The outer facet is allowed to be any tetrahedron in the chosen complex.",
+      "clause": "diagram",
+      "conclusion": "One triangulation has neither a vertex-preserving move nor a Euclidean diagram. A second nonisomorphic triangulation witnesses a distinct vertex of the graph.",
+      "definitions": "A pure simplicial complex whose realization is homeomorphic to the three-sphere models the cited tetrahedralization. Links identify the local bistellar moves.",
+      "dependencies": "The realization uses barycentric coordinates. A diagram tests injectivity, affine independence, convex hull coverage and face-to-face intersection inside the outer simplex.",
+      "hypotheses": "All labels occur as vertices and all faces extend to tetrahedra. The forbidden moves preserve vertex count and use two and three vertices across the exchanged configurations.",
+      "nonvacuity": "Repeatedly subdividing the inside of one tetrahedron in a diagram of a simplex boundary produces geometrically realizable examples on sixteen vertices.",
+      "quantifiers": "The witness selects two tetrahedral complexes on sixteen labels. Moves range over disjoint face and replacement configurations, and diagrams range over all outer tetrahedra and injective placements.",
+      "scope_and_credit": "The source explicitly identifies the example as topological and nonrealizable by straight tetrahedra. This conclusion is attributed to Dougherty, Faber and Murphy.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a8ad78d32bc273fc0928c8e16fe8abd018058f7fa0fbceda27ae5587c135fb49",
+  "repository": "lean4human/L4H-20261215-151310-C08C-AnIsolatedSphereTriangulationWithoutAGeometricDiagram",
+  "reviewer_operation": "site-review-EuJpECJ1ibPs0vV9cXYf4DvU02i-qm_cni2Qg9WeOVo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Dougherty, Faber and Murphy construct a sixteen-vertex tetrahedralization of the three-sphere whose only admissible bistellar flips insert vertices. Their geometric argument excludes a straight diagram after selecting the outer tetrahedron. A geometrically realizable sixteen-vertex stacked sphere supplies a distinct isomorphism class.",
+  "source_digest": "ca059c4798cf614a40338bb4ed262a7fbd12734640b29150c734a1d6a8e133ff",
+  "target_id": "proposition"
+}
