@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-151310-C08C-AnIsolatedSphereTriangulationWithoutAGeometricDiagram",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4738495435c38efd60e729f75e9c5064989d37a79714ae5228ac6f9cf6a95fde",
+      "source": {
+        "revision": "532588eb503300d7ae20b0337ee3c38cf6ca0618",
+        "path": "README.md",
+        "sha256": "ca059c4798cf614a40338bb4ed262a7fbd12734640b29150c734a1d6a8e133ff",
+        "authors": [
+          "Randall Dougherty",
+          "Vance Faber",
+          "Michael Murphy"
+        ],
+        "locator": "Problem 28, Partial and Related Results, topological tetrahedralizations and geometric realizability",
+        "prior_credit": "The Open Problems Project cites Randall Dougherty, Vance Faber and Michael Murphy for both the obstruction and its geometric limitation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Among triangulations of the three sphere on sixteen vertices, there are two nonisomorphic triangulations, one of which admits neither a vertex preserving bistellar move nor a geometric three dimensional diagram. Thus their flip graph is disconnected.",
+          "title": "An isolated triangulation of the three sphere without a geometric diagram",
+          "value": "An isolated sphere triangulation shows failure of connectivity for topological moves, while the diagram condition explains the limitation of this example."
+        },
+        "zh": {
+          "statement": "在十六个顶点上的三维球面剖分中，存在两种不同构的剖分，其中一种既不允许保持顶点的双星翻转，也没有三维几何图解。因此该翻转图不连通。",
+          "title": "没有几何图解的孤立三维球面剖分",
+          "value": "孤立球面剖分说明拓扑情形下连通性可以失效。几何图解的条件说明此例的适用范围。"
+        }
+      }
+    }
+  }
 }
