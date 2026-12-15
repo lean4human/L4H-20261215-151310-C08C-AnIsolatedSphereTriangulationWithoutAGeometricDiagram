@@ -620,7 +620,7 @@ private theorem dfm_rotated_case103 (p : DfmSphereVertex → DiagramPoint)
 theorem dfm_cases :
     ∀ q ∈ dfmSortedFacets, ∀ p : DfmSphereVertex → DiagramPoint, DfmDiagramData q p → False := by
   simp only [dfmSortedFacets, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff,
-    false_implies, implies_true, and_true]
+    implies_true, and_true]
   exact ⟨dfm_rotated_case0, dfm_rotated_case1, dfm_rotated_case2, dfm_rotated_case3, dfm_rotated_case4,
     dfm_rotated_case5, dfm_rotated_case6, dfm_rotated_case7, dfm_rotated_case8, dfm_rotated_case9,
     dfm_rotated_case10, dfm_rotated_case11, dfm_rotated_case12, dfm_rotated_case13, dfm_rotated_case14,
